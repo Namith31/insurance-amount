@@ -1,0 +1,2 @@
+# insurance-amount
+mini project
